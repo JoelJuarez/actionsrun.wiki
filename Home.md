@@ -7,4 +7,4 @@ Aqui se pondra la primer pagina con los links
 y mas cosas 
 
 
-![](https://github.com/JoelJuarez/actionsrun/blob/main/img/Screen%20Shot%202023-04-25%20at%2017.57.47.png)
+
